@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>JIYA SPA | Thai Massage & Wellness in Hubballi</title>
+<meta name="description" content="Relax, refresh and restore at JIYA SPA in Hubballi. Explore massage services and book your appointment on WhatsApp.">
+<style>
+:root{--gold:#d6b36a;--cream:#f4ead6;--black:#090909;--muted:#b9b0a2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #4b3b20;backdrop-filter:blur(10px)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:3px;color:var(--gold);font-weight:bold}.brand small{display:block;font:10px Arial;letter-spacing:4px;color:#eee;text-align:center}
+nav{display:flex;gap:22px;font-size:14px;color:#eee}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#17120a;padding:12px 20px;border-radius:3px;font-weight:bold;border:1px solid var(--gold);cursor:pointer}.btn.outline{background:transparent;color:var(--gold)}
+.hero{min-height:590px;display:grid;align-items:center;background:linear-gradient(90deg,#080808 0%,#080808e8 42%,#08080838 100%),url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px;padding:90px 0}.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;text-transform:uppercase}.hero h1{font:clamp(42px,7vw,76px)/1.08 Georgia,serif;margin:18px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:520px;color:#e0d8ca;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+section{padding:78px 0}.section-title{text-align:center;margin-bottom:38px}.section-title h2{font:clamp(30px,4vw,44px) Georgia,serif;margin:6px 0;color:var(--gold)}.section-title p{color:var(--muted);margin:0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.intro img{width:100%;height:360px;object-fit:cover;border:1px solid #705a30}.intro h2{font:38px Georgia,serif;color:var(--gold);line-height:1.2}.intro p{color:#c9c0b2}
+.services{background:#111}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#191714;border:1px solid #46391f;padding:25px}.card h3{color:var(--gold);font:23px Georgia,serif;margin:10px 0}.card p{color:var(--muted);font-size:14px;min-height:48px}.price{font-size:22px;color:var(--cream);font-weight:bold}.price small{font-size:12px;color:var(--muted);font-weight:normal}.card .btn{margin-top:15px;padding:9px 14px;font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery img{width:100%;height:230px;object-fit:cover;border:1px solid #4a3b22}
+.booking{background:linear-gradient(120deg,#19140c,#080808);border-top:1px solid #4b3b20;border-bottom:1px solid #4b3b20}.booking-box{max-width:680px;margin:auto;text-align:center}.booking-box h2{font:40px Georgia,serif;color:var(--gold)}.booking-box p{color:var(--muted)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px;text-align:left}input,select,textarea{width:100%;padding:14px;background:#0d0d0d;border:1px solid #65512c;color:#fff;border-radius:3px;font:15px Arial}textarea{grid-column:1/-1;min-height:90px}form button{grid-column:1/-1}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h3{color:var(--gold);font:27px Georgia,serif}.contact p{color:var(--muted)}.map{width:100%;height:280px;border:0;filter:grayscale(1) invert(.88) contrast(.9)}
+footer{padding:28px 0;text-align:center;color:#988d7b;border-top:1px solid #40331d;font-size:13px}.float{position:fixed;right:18px;bottom:18px;z-index:20;background:#1eaa59;color:white;padding:13px 18px;border-radius:30px;box-shadow:0 5px 20px #0008;font-weight:bold}
+@media(max-width:760px){nav{display:none}.hero{min-height:540px}.hero-content{padding:70px 0}.intro,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}section{padding:58px 0}.intro img{height:260px}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr}form{grid-template-columns:1fr}textarea,form button{grid-column:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">JIYA SPA<small>THAI MASSAGE & WELLNESS</small></a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services & Prices</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/919771234792?text=Hello%20JIYA%20SPA%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book Now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Relax • Rejuvenate • Restore</div>
+<h1>Find Your <span>Peace</span><br>At JIYA SPA</h1>
+<p>Escape the everyday and enjoy a calming wellness experience with our massage and relaxation services in Hubballi.</p>
+<div class="actions"><a class="btn" href="#services">Explore Services</a><a class="btn outline" href="tel:+919771234792">Call 9771234792</a></div>
+</div></div></section>
+<section id="about"><div class="wrap intro">
+<img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85" alt="Peaceful spa massage room">
+<div><div class="eyebrow">Welcome to JIYA SPA</div><h2>A little time for yourself makes a big difference.</h2><p>Step into a peaceful space designed to help you slow down, relax and feel refreshed. Choose a service that suits your comfort and let our team help you unwind.</p><p><strong style="color:#d6b36a">Location:</strong> Hubballi, Karnataka</p><a class="btn" href="#contact">Find Us</a></div>
+</div></section>
+<section class="services" id="services"><div class="wrap">
+<div class="section-title"><div class="eyebrow">Our Treatments</div><h2>Massage Menu & Prices</h2><p>Sample starting prices — please confirm the final price before booking.</p></div>
+<div class="cards">
+<article class="card"><div class="eyebrow">60 Minutes</div><h3>Swedish Relaxation</h3><p>A gentle full-body massage experience to help you relax.</p><div class="price">₹1,499 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+<article class="card"><div class="eyebrow">60 Minutes</div><h3>Traditional Thai</h3><p>A traditional assisted stretching and pressure-point experience.</p><div class="price">₹1,799 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+<article class="card"><div class="eyebrow">60 Minutes</div><h3>Deep Tissue</h3><p>Focused massage using firmer pressure, based on your comfort.</p><div class="price">₹1,999 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+<article class="card"><div class="eyebrow">45 Minutes</div><h3>Head, Neck & Shoulder</h3><p>A focused session for a relaxing break.</p><div class="price">₹999 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+<article class="card"><div class="eyebrow">60 Minutes</div><h3>Foot Reflexology</h3><p>A soothing foot-focused relaxation session.</p><div class="price">₹1,199 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+<article class="card"><div class="eyebrow">90 Minutes</div><h3>Aroma Relaxation</h3><p>A calming massage experience with aromatic oils.</p><div class="price">₹2,299 <small>/ session</small></div><a class="btn" href="#booking">Book This</a></article>
+</div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-title"><div class="eyebrow">The JIYA Experience</div><h2>Relaxing Spaces</h2><p>A glimpse of a calm and welcoming spa atmosphere.</p></div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=700&q=80" alt="Spa massage treatment">
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=80" alt="Relaxing spa interior">
+<img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=700&q=80" alt="Spa wellness treatment">
+</div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-box"><div class="eyebrow">Your Relaxation Starts Here</div><h2>Book an Appointment</h2><p>Choose your preferred service and send your booking request on WhatsApp. We will confirm availability with you.</p>
+<form id="bookingForm">
+<input id="guest" placeholder="Your name" required>
+<input id="phone" type="tel" placeholder="Your phone number" required>
+<select id="service"><option>Swedish Relaxation</option><option>Traditional Thai</option><option>Deep Tissue</option><option>Head, Neck & Shoulder</option><option>Foot Reflexology</option><option>Aroma Relaxation</option></select>
+<input id="date" type="date" required>
+<input id="time" type="time" required>
+<textarea id="notes" placeholder="Any message (optional)"></textarea>
+<button class="btn" type="submit">Send Booking Request on WhatsApp</button>
+</form></div></section>
+<section id="contact"><div class="wrap"><div class="section-title"><div class="eyebrow">Visit or Contact Us</div><h2>We’d Love to Welcome You</h2></div>
+<div class="contact"><div><h3>JIYA SPA</h3><p>Hubballi, Karnataka, India</p><p><strong style="color:#d6b36a">Phone / WhatsApp:</strong><br><a href="tel:+919771234792">9771234792</a></p><p><strong style="color:#d6b36a">Hours:</strong><br>Open daily — please call to confirm appointment availability.</p><a class="btn" href="https://wa.me/919771234792" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<iframe class="map" title="Map of Hubballi" loading="lazy" src="https://www.google.com/maps?q=Hubballi,Karnataka&output=embed"></iframe></div></div></section>
+</main>
+<footer>© <span id="year"></span> JIYA SPA · Hubballi, Karnataka · All rights reserved.</footer>
+<a class="float" href="https://wa.me/919771234792?text=Hello%20JIYA%20SPA%2C%20I%20want%20to%20book." target="_blank" rel="noopener">WhatsApp Booking</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value;
+ const msg=`Hello JIYA SPA, I would like to request an appointment.%0AName: ${encodeURIComponent(v('guest'))}%0APhone: ${encodeURIComponent(v('phone'))}%0AService: ${encodeURIComponent(v('service'))}%0ADate: ${encodeURIComponent(v('date'))}%0ATime: ${encodeURIComponent(v('time'))}%0AMessage: ${encodeURIComponent(v('notes'))}`;
+ window.open('https://wa.me/919771234792?text='+msg,'_blank');
+});
+</script>
+</body></html>
